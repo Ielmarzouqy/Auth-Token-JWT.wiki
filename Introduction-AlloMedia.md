@@ -1,0 +1,1 @@
+-AlloMedia, a restaurant meal delivery application, is tasked with creating an attractive and user-friendly interface that allows customers to browse restaurants. This application consists of two parts:
