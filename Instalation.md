@@ -9,7 +9,7 @@ Before starting the app you should have:
 > 2. Navigate to the server folder
 
 > `cd ./server
-> `
+ `
 > 3. Install dependencies:
 
 > `npm install`
@@ -19,6 +19,7 @@ Before starting the app you should have:
 > `cd ../clinet`
 
 > 5. Install dependencies:
+
 > `npm install`
 
 
